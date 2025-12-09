@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Connect - Modern College & Student Platform</title>
+    <style>
+        :root {
+            --font-family-display: Arial, sans-serif;
+            --font-weight-display: 600;
+            --font-family-content: Arial, sans-serif;
+            --font-weight-content: 400;
+            --font-size-content: 16px;
+            --line-height-content: 1.4;
+        }
+
+        body.theme-dark {
+            --color-bg-base: #0f172a;
+            --color-bg-elevated: #020617;
+            --color-bg-surface: #1e293b;
+            --color-bg-muted: #334155;
+            --color-text-primary: #f1f5f9;
+            --color-text-secondary: #cbd5e1;
+            --color-text-muted: #94a3b8;
+            --color-text-accent: #38bdf8;
+            --color-primary: #38bdf8;
+            --color-primary-foreground: #0f172a;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-family-content);
+            font-weight: var(--font-weight-content);
+            font-size: var(--font-size-content);
+            line-height: var(--line-height-content);
+            overflow-x: hidden;
+        }
+
+        .slide {
+            width: 960px;
+            height: 540px;
+            margin: 0 auto 20px;
+            display: flex;
+            flex-shrink: 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .row { flex-direction: row; }
+        .col { flex-direction: column; }
+        .center {
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .space-between { justify-content: space-between; }
+        .items-center { align-items: center; }
+        .items-start { align-items: flex-start; }
+        .items-end { align-items: flex-end; }
+        .fill-width { flex: 1; }
+        .fill-height { flex: 1; display: flex; flex-direction: column; }
+
+        .gap-sm { gap: 0.5rem; }
+        .gap-md { gap: 1rem; }
+        .gap-lg { gap: 1.5rem; }
+        .gap-xl { gap: 2rem; }
+        .gap-2xl { gap: 3rem; }
+
+        .p-4 { padding: 1rem; }
+        .p-6 { padding: 1.5rem; }
+        .p-8 { padding: 2rem; }
+        .p-12 { padding: 3rem; }
+        .p-16 { padding: 4rem; }
+
+        .mb-2 { margin-bottom: 0.5rem; }
+        .mb-4 { margin-bottom: 1rem; }
+        .mb-6 { margin-bottom: 1.5rem; }
+        .mb-8 { margin-bottom: 2rem; }
+        .mb-12 { margin-bottom: 3rem; }
+
+        .mt-2 { margin-top: 0.5rem; }
+        .mt-4 { margin-top: 1rem; }
+        .mt-6 { margin-top: 1.5rem; }
+        .mt-8 { margin-top: 2rem; }
+        .mt-12 { margin-top: 3rem; }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-family-display);
+            font-weight: var(--font-weight-display);
+            line-height: 1.2;
+            margin: 0;
+        }
+
+        h1 { font-size: 3rem; }
+        h2 { font-size: 2.25rem; }
+        h3 { font-size: 1.75rem; }
+        h4 { font-size: 1.5rem; }
+        h5 { font-size: 1.25rem; }
+        h6 { font-size: 1rem; }
+
+        .text-6xl { font-size: 3.75rem; }
+        .text-5xl { font-size: 3rem; }
+        .text-4xl { font-size: 2.25rem; }
+        .text-3xl { font-size: 1.875rem; }
+        .text-2xl { font-size: 1.5rem; }
+        .text-xl { font-size: 1.25rem; }
+        .text-lg { font-size: 1.125rem; }
+        .text-base { font-size: 1rem; }
+        .text-sm { font-size: 0.875rem; }
+        .text-xs { font-size: 0.75rem; }
+
+        .font-bold { font-weight: 700; }
+        .font-semibold { font-weight: 600; }
+        .font-medium { font-weight: 500; }
+        .font-normal { font-weight: 400; }
+
+        .text-center { text-align: center; }
+        .text-left { text-align: left; }
+        .text-right { text-align: right; }
+
+        .opacity-90 { opacity: 0.9; }
+        .opacity-80 { opacity: 0.8; }
+        .opacity-70 { opacity: 0.7; }
+        .opacity-60 { opacity: 0.6; }
+
+        ul, ol {
+            margin-left: 2rem;
+            line-height: 1.8;
+        }
+
+        ul li { list-style: disc; }
+        ol li { list-style: decimal; }
+
+        li { margin-bottom: 0.75rem; }
+        li:last-child { margin-bottom: 0; }
+
+        .card-rect {
+            padding: 2rem;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body class="theme-dark">
+
+    <!-- SLIDE 1: Title Slide - Hero Design -->
+    <section class="slide p-16 col center" style="background: linear-gradient(135deg, #020617 0%, #0f172a 50%, #1a1f3a 100%); color: #f1f5f9; position: relative; overflow: hidden;">
+        <div style="position: absolute; top: -50%; right: -10%; width: 500px; height: 500px; background: radial-gradient(circle, rgba(56, 189, 248, 0.15) 0%, transparent 70%); border-radius: 50%;"></div>
+        <div style="position: absolute; bottom: -30%; left: -5%; width: 400px; height: 400px; background: radial-gradient(circle, rgba(6, 182, 212, 0.1) 0%, transparent 70%); border-radius: 50%;"></div>
+        <div style="position: relative; z-index: 1;">
+            <div style="font-size: 5rem; margin-bottom: 1rem; animation: bounce 2s infinite;">🎓</div>
+            <h1 class="text-6xl mb-4" style="color: #38bdf8; font-weight: 700; letter-spacing: -1px;">Campus Connect</h1>
+            <p class="text-2xl mb-4" style="color: #06b6d4; font-weight: 500;">Connecting Colleges & Students</p>
+            <div style="height: 3px; width: 150px; background: linear-gradient(90deg, #38bdf8, #06b6d4); margin: 2rem auto 1rem;"></div>
+            <p class="text-lg" style="color: #cbd5e1; max-width: 600px; line-height: 1.6;">A unified platform bridging the gap between institutions and learners</p>
+        </div>
+    </section>
+
+    <!-- SLIDE 2: Problem & Solution - Side by Side -->
+    <section class="slide p-16 col" style="background-color: #0f172a; color: #f1f5f9;">
+        <h2 class="mb-8" style="color: #38bdf8; text-align: center; font-size: 2.5rem;">The Challenge & Solution</h2>
+        <div class="fill-height row gap-xl">
+            <div class="fill-width" style="background: linear-gradient(135deg, rgba(239, 68, 68, 0.15) 0%, rgba(239, 68, 68, 0.05) 100%); padding: 2rem; border-radius: 1.2rem; border-left: 5px solid #ef4444;">
+                <h3 style="color: #ef4444; margin-bottom: 1.2rem; font-size: 1.5rem;">❌ Current Challenges</h3>
+                <ul style="color: #cbd5e1; font-size: 1rem; line-height: 2;">
+                    <li>Fragmented information sources</li>
+                    <li>Missed announcements & events</li>
+                    <li>Limited student networking</li>
+                </ul>
+            </div>
+            <div class="fill-width" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.15) 0%, rgba(16, 185, 129, 0.05) 100%); padding: 2rem; border-radius: 1.2rem; border-left: 5px solid #10b981;">
+                <h3 style="color: #10b981; margin-bottom: 1.2rem; font-size: 1.5rem;">✅ Our Solution</h3>
+                <ul style="color: #cbd5e1; font-size: 1rem; line-height: 2;">
+                    <li>Unified communication hub</li>
+                    <li>Real-time notifications</li>
+                    <li>Community & networking</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 3: Key Features - Grid Card Design -->
+    <section class="slide p-16 col" style="background-color: #0f172a; color: #f1f5f9;">
+        <h2 class="mb-8" style="color: #38bdf8; text-align: center; font-size: 2.5rem;">🌟 Platform Highlights</h2>
+        <div class="fill-height" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+            <div style="background: linear-gradient(135deg, rgba(56, 189, 248, 0.2) 0%, rgba(56, 189, 248, 0.05) 100%); padding: 1.8rem; border-radius: 1.2rem; border: 1px solid rgba(56, 189, 248, 0.3); transition: all 0.3s ease;">
+                <div style="font-size: 2.5rem; margin-bottom: 0.8rem;">📢</div>
+                <h4 style="color: #38bdf8; margin-bottom: 0.6rem; font-size: 1.2rem;">Announcements</h4>
+                <p style="color: #cbd5e1; line-height: 1.5;">Instant broadcasts to all students</p>
+            </div>
+            <div style="background: linear-gradient(135deg, rgba(6, 182, 212, 0.2) 0%, rgba(6, 182, 212, 0.05) 100%); padding: 1.8rem; border-radius: 1.2rem; border: 1px solid rgba(6, 182, 212, 0.3);">
+                <div style="font-size: 2.5rem; margin-bottom: 0.8rem;">🎉</div>
+                <h4 style="color: #38bdf8; margin-bottom: 0.6rem; font-size: 1.2rem;">Events</h4>
+                <p style="color: #cbd5e1; line-height: 1.5;">Create & manage campus events</p>
+            </div>
+            <div style="background: linear-gradient(135deg, rgba(168, 85, 247, 0.2) 0%, rgba(168, 85, 247, 0.05) 100%); padding: 1.8rem; border-radius: 1.2rem; border: 1px solid rgba(168, 85, 247, 0.3);">
+                <div style="font-size: 2.5rem; margin-bottom: 0.8rem;">📚</div>
+                <h4 style="color: #38bdf8; margin-bottom: 0.6rem; font-size: 1.2rem;">Study Materials</h4>
+                <p style="color: #cbd5e1; line-height: 1.5;">Share notes & course content</p>
+            </div>
+            <div style="background: linear-gradient(135deg, rgba(245, 158, 11, 0.2) 0%, rgba(245, 158, 11, 0.05) 100%); padding: 1.8rem; border-radius: 1.2rem; border: 1px solid rgba(245, 158, 11, 0.3);">
+                <div style="font-size: 2.5rem; margin-bottom: 0.8rem;">👥</div>
+                <h4 style="color: #38bdf8; margin-bottom: 0.6rem; font-size: 1.2rem;">Community</h4>
+                <p style="color: #cbd5e1; line-height: 1.5;">Connect & network with peers</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 4: Impact & Growth - Metrics Showcase -->
+    <section class="slide p-16 col center" style="background: linear-gradient(135deg, #0f172a 0%, #1a1f3a 100%); color: #f1f5f9;">
+        <h2 class="mb-8" style="color: #38bdf8; font-size: 2.5rem;">📊 Platform Impact</h2>
+        <div class="row gap-xl" style="width: 100%; align-items: center;">
+            <div style="flex: 1; text-align: center;">
+                <div style="background: linear-gradient(135deg, #38bdf8 0%, #06b6d4 100%); padding: 2rem; border-radius: 1rem; margin-bottom: 0.8rem;">
+                    <div class="text-5xl" style="color: white; font-weight: bold; line-height: 1;">5,234</div>
+                </div>
+                <p style="color: #cbd5e1; font-size: 1rem;">Active Students</p>
+            </div>
+            <div style="flex: 1; text-align: center;">
+                <div style="background: linear-gradient(135deg, #38bdf8 0%, #06b6d4 100%); padding: 2rem; border-radius: 1rem; margin-bottom: 0.8rem;">
+                    <div class="text-5xl" style="color: white; font-weight: bold; line-height: 1;">128</div>
+                </div>
+                <p style="color: #cbd5e1; font-size: 1rem;">Colleges</p>
+            </div>
+            <div style="flex: 1; text-align: center;">
+                <div style="background: linear-gradient(135deg, #38bdf8 0%, #06b6d4 100%); padding: 2rem; border-radius: 1rem; margin-bottom: 0.8rem;">
+                    <div class="text-5xl" style="color: white; font-weight: bold; line-height: 1;">1,056</div>
+                </div>
+                <p style="color: #cbd5e1; font-size: 1rem;">Events Hosted</p>
+            </div>
+            <div style="flex: 1; text-align: center;">
+                <div style="background: linear-gradient(135deg, #38bdf8 0%, #06b6d4 100%); padding: 2rem; border-radius: 1rem; margin-bottom: 0.8rem;">
+                    <div class="text-5xl" style="color: white; font-weight: bold; line-height: 1;">12.8k</div>
+                </div>
+                <p style="color: #cbd5e1; font-size: 1rem;">Notes Shared</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 5: Technology & Future - Modern Layout -->
+    <section class="slide p-16 col" style="background-color: #0f172a; color: #f1f5f9;">
+        <h2 class="mb-8" style="color: #38bdf8; text-align: center; font-size: 2.5rem;">🚀 Tech Stack & Vision</h2>
+        <div class="fill-height row gap-xl">
+            <div class="fill-width">
+                <h3 style="color: #06b6d4; margin-bottom: 1.2rem; font-size: 1.3rem;">💻 Built With</h3>
+                <div style="display: flex; flex-direction: column; gap: 1rem;">
+                    <div style="background: rgba(56, 189, 248, 0.15); padding: 1.2rem; border-radius: 0.8rem; border-left: 4px solid #38bdf8;">
+                        <p style="color: #38bdf8; font-weight: 600; margin-bottom: 0.3rem;">Frontend</p>
+                        <p style="color: #cbd5e1; font-size: 0.95rem;">HTML5, CSS3, JavaScript</p>
+                    </div>
+                    <div style="background: rgba(6, 182, 212, 0.15); padding: 1.2rem; border-radius: 0.8rem; border-left: 4px solid #06b6d4;">
+                        <p style="color: #38bdf8; font-weight: 600; margin-bottom: 0.3rem;">Backend</p>
+                        <p style="color: #cbd5e1; font-size: 0.95rem;">Flask, Python, REST APIs</p>
+                    </div>
+                </div>
+            </div>
+            <div class="fill-width">
+                <h3 style="color: #06b6d4; margin-bottom: 1.2rem; font-size: 1.3rem;">🎯 What's Next</h3>
+                <ul style="color: #cbd5e1; font-size: 1rem; line-height: 2; margin-left: 1.5rem;">
+                    <li>Mobile apps (iOS & Android)</li>
+                    <li>AI-powered recommendations</li>
+                    <li>Video streaming integration</li>
+                    <li>Advanced analytics dashboard</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- SLIDE 6: Call to Action - Premium Design -->
+    <section class="slide p-16 col center" style="background: linear-gradient(135deg, #020617 0%, #0f172a 50%, #1a1f3a 100%); color: #f1f5f9; position: relative; overflow: hidden;">
+        <div style="position: absolute; top: -40%; right: -10%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(56, 189, 248, 0.2) 0%, transparent 70%); border-radius: 50%;"></div>
+        <div style="position: absolute; bottom: -30%; left: -5%; width: 500px; height: 500px; background: radial-gradient(circle, rgba(6, 182, 212, 0.15) 0%, transparent 70%); border-radius: 50%;"></div>
+        <div style="position: relative; z-index: 1;">
+            <h2 class="text-5xl mb-6" style="color: #38bdf8; font-weight: 700;">Ready to Transform Education?</h2>
+            <p class="text-xl mb-8" style="color: #cbd5e1; line-height: 1.6; max-width: 600px;">Join thousands of students and colleges already connected through Campus Connect</p>
+            <div style="display: flex; gap: 1rem; justify-content: center; margin-bottom: 2rem;">
+                <div style="background: linear-gradient(135deg, #38bdf8, #06b6d4); padding: 1rem 2rem; border-radius: 0.8rem; color: #020617; font-weight: 600; font-size: 1.1rem;">Get Started Now</div>
+                <div style="border: 2px solid #38bdf8; color: #38bdf8; padding: 1rem 2rem; border-radius: 0.8rem; font-weight: 600; font-size: 1.1rem;">Learn More</div>
+            </div>
+            <p class="text-sm" style="color: #94a3b8;">🎓 Campus Connect • Bridging the gap between institutions and learners worldwide</p>
+        </div>
+    </section>
+
+</body>
+</html>
